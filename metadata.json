@@ -1,0 +1,5 @@
+{
+  "name": "City Hole",
+  "description": "A Hole.io style game where you control a black hole and consume a city to grow larger.",
+  "requestFramePermissions": []
+}
